@@ -1,0 +1,56 @@
+{
+ "app": "StaffTraveler",
+ "domain": "stafftraveler.com",
+ "page": "https://eddieatadapty.github.io/stafftraveler-flow-rebuild/",
+ "flows": [
+  {
+   "channel": "Meta",
+   "ad": "Plan A looking a little crowded?",
+   "headline": "Let’s find your plan B before you leave home.",
+   "asks": "Which flight is your Plan A?",
+   "paywall_opens_on": "PRO Annual, $49.99 a year ($4.17 a month), 7 days free",
+   "note": "Alternative Flights on their own Plan A before any price"
+  },
+  {
+   "channel": "Meta (pilotsavannah, partnership ad)",
+   "ad": "Travel like a pro with @stafftravelerapp’s new pro features!!",
+   "headline": "See how full your flight will be, before anyone answers.",
+   "asks": "How do you fly standby most?",
+   "paywall_opens_on": "Try PRO free for 7 days. Here’s exactly how it works.",
+   "note": "a Load Prediction on their flight, then the trial as Today, Day 5, Day 7"
+  },
+  {
+   "channel": "App Store",
+   "ad": "Get the loads for flights you wish to non-rev on",
+   "headline": "Your commute, on one board.",
+   "asks": "Where do you commute from, and to?",
+   "paywall_opens_on": "PRO Annual, $49.99 a year, with two PRO members’ quotes",
+   "note": "FIDS on their commute with a prediction on every flight"
+  }
+ ],
+ "today": {
+  "text": "every new member signs up, gets 5 free credits and the search, and finds PRO in the menu or on the Explore tab",
+  "source": "audit_frames (FAQ, site and App Store release notes; we could not install the app)"
+ },
+ "prices": {
+  "yearly": "$49.99",
+  "monthly": "$4.99",
+  "trial": "7 days",
+  "source": "stafftraveler.com/pro; US App Store In-App Purchases"
+ },
+ "ads_link_to": "stafftraveler.com (their own Meta video) and the creator’s Instagram (partnership video); 2 active Meta ads, 8 December 2026",
+ "rebuild": "each arrival gets its own first launch: one question, PRO working on their own flight before any price, the account after the first win, a paywall per arrival with the same two plans, and the month with the same trial if they close",
+ "ideas": [
+  {"n": 1, "title": "Ask one question that fits where they came from", "screen": "One question", "outcome": "trials started +10–15%"},
+  {"n": 2, "title": "Show PRO working on their own flight first", "screen": "First win", "outcome": "trials started +10–20%"},
+  {"n": 3, "title": "Say what happens on day 7", "screen": "Paywall", "outcome": "trials started +5–15%"},
+  {"n": 4, "title": "Make the annual saving plain", "screen": "Paywall", "outcome": "revenue per paying member +5–10%"},
+  {"n": 5, "title": "If they close, offer the month with the same trial", "screen": "If they close", "outcome": "trials started +3–8%"}
+ ],
+ "outcome": {
+  "trials_started": "+10–20%",
+  "revenue_per_paying_member": "+5–10%"
+ },
+ "languages": ["EN"],
+ "url": "https://eddieatadapty.github.io/stafftraveler-flow-rebuild/"
+}
